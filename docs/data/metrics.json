@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-22 15:16:50",
+  "generated_at": "2026-12-22 17:46:39",
   "refresh_context": {
     "trigger": "schedule",
     "trigger_label": "定时触发",
-    "generated_at": "2026-12-22 15:16:50"
+    "generated_at": "2026-12-22 17:46:39"
   },
   "summary": {
     "total_picks": 29,
@@ -12,7 +12,7 @@
     "summary_basis_count": 27,
     "profitable_picks": 0,
     "win_rate": 0.0,
-    "average_return": -0.385077,
+    "average_return": -0.385025,
     "average_return_5d": 0.10966,
     "average_return_10d": 0.130011,
     "average_return_20d": 0.338139
@@ -283,11 +283,11 @@
       "entry_time": null,
       "entry_price": 56.06,
       "entry_price_source": "daily_close",
-      "current_price": 33.82,
+      "current_price": 33.9,
       "current_price_source": "daily_close",
-      "market_current_price": 33.82,
+      "market_current_price": 33.9,
       "market_current_date": "2026-12-22",
-      "return_rate": -0.396718,
+      "return_rate": -0.395291,
       "return_5d": 0.046379,
       "return_5d_price": 58.66,
       "return_5d_price_source": "daily_close",
@@ -299,8 +299,8 @@
       "return_20d_price_source": "daily_close",
       "max_gain": 1.694791,
       "max_gain_price": 151.07,
-      "max_drawdown": -0.759065,
-      "max_drawdown_price": 33.82,
+      "max_drawdown": -0.758495,
+      "max_drawdown_price": 33.9,
       "is_profitable": false,
       "current_date": "2026-12-22",
       "is_take_profit": false,
@@ -1413,8 +1413,8 @@
       "recommendation_count": 1,
       "profitable_count": 0,
       "win_rate": 0.0,
-      "average_return": -0.396718,
-      "latest_return": -0.396718,
+      "average_return": -0.395291,
+      "latest_return": -0.395291,
       "first_recommend_date": "2026-05-22",
       "latest_recommend_date": "2026-05-22"
     },
